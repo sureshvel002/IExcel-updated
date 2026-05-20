@@ -1,24 +1,31 @@
 import { useNavigate } from "react-router-dom";
-import { Images, MessageSquare, FileText, ArrowRight } from "lucide-react";
+import { Images, MessageSquare, FileText, Layers, ArrowRight } from "lucide-react";
 
 const sections = [
   {
     title: "Challenge Cards",
-    description: "12 True / CP challenge cards across telecom, fintech, retail, and enterprise — framing the problem and where GenAI changes the economics.",
+    description: "12 iExcel challenge cards across telecom, fintech, retail, and enterprise — framing the problem and where GenAI changes the economics.",
     icon: Images,
     path: "/challenge-cards",
     gradient: "from-primary to-accent",
   },
   {
+    title: "Level Challenge Cards",
+    description: "Level 1, 2 and 3 challenge cards — from foundational use cases to intermediate reconcilers and advanced sprint / workforce dashboards.",
+    icon: Layers,
+    path: "/levels",
+    gradient: "from-accent to-primary",
+  },
+  {
     title: "Deep Research Report",
-    description: "True / CP AI Immersion deep research report — view in-app or download for offline reference.",
+    description: "iExcel AI Immersion deep research report — view in-app or download for offline reference.",
     icon: FileText,
     path: "/deep-research",
     gradient: "from-accent to-primary",
   },
   {
     title: "Prompts",
-    description: "Double Diamond framework prompts for the True Corp AI immersion session. Copy and use with your favourite AI tool.",
+    description: "Double Diamond framework prompts for the iExcel AI immersion session. Copy and use with your favourite AI tool.",
     icon: MessageSquare,
     path: "/prompts",
     gradient: "from-primary to-accent",
@@ -33,17 +40,17 @@ const Index = () => {
       <div className="max-w-6xl w-full animate-fade-in">
         <div className="text-center mb-8 sm:mb-12">
           <p className="text-xs sm:text-sm font-medium tracking-widest uppercase text-muted-foreground mb-3">
-            True Corp Program &bull; Rapid Build Immersion
+            iExcel Program &bull; Rapid Build Immersion
           </p>
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-bold font-display text-foreground mb-4">
-            True Corp AI Coaching Toolkit
+            iExcel AI Coaching Toolkit
           </h1>
           <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto">
-            Challenge cards and a step-by-step prompt framework for the True / CP AI Immersion — from problem context to a working prototype.
+            Challenge cards and a step-by-step prompt framework for the iExcel AI Immersion — from problem context to a working prototype.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
           {sections.map((section) => (
             <button
               key={section.path}
